@@ -1,0 +1,28 @@
+# FARMTECH SOLUTIONS — Fase 7
+# Dependências do Projeto
+# Instale com: pip install -r requirements.txt
+
+# Dashboard
+streamlit>=1.35.0
+
+# Machine Learning
+scikit-learn>=1.4.0
+numpy>=1.26.0
+pandas>=2.2.0
+
+# Visualização
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.20.0
+
+# Visão Computacional (opcional — Fase 6)
+Pillow>=10.3.0
+
+# AWS (opcional — Fase 5)
+boto3>=1.34.0
+
+# Banco de dados
+# sqlite3 já vem na stdlib do Python
+
+# Utilitários
+python-dotenv>=1.0.0
